@@ -1,5 +1,5 @@
 # Our Last Sync - Source Code
-A 2-player online co-op game built in Unreal Engine 5.5, currently in development. Players control robots escaping a failing space station headed toward a black hole, using paired black hole and white hole abilities to solve puzzles together.
+A 2-player local and online split-screen co-op game built in Unreal Engine 5.5, currently in development. Players control robots escaping a failing space station headed toward a black hole, using paired black hole and white hole abilities to solve puzzles together.
 
 This repo is a snapshot of the C++ source code, updated periodically as the game progresses. The full Unreal project is managed separately in Plastic SCM and isn't included here.
 
